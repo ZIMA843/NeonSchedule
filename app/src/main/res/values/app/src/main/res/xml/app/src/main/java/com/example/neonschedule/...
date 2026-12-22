@@ -1,0 +1,11 @@
+package com.example.neonschedule.data
+
+import java.util.UUID
+
+data class Lesson(
+    val id: String = UUID.randomUUID().toString(),
+    val subject: String,
+    val startTime: String,
+    val endTime: String,
+    val room: String? = null
+)
